@@ -27,7 +27,7 @@ To change the breakpoint, replace every `lg:` in `Header.astro` and the two `#he
 
 ## Menu width
 
-Five top-level items at ~0.94 rem need about 470 px. If you add items, either shorten labels, reduce `px-4` on the links, or keep the hamburger up to `xl`.
+Five top-level items at ~0.94 rem need about 470 px. If you add items, either shorten labels, reduce `lg:px-2 xl:px-4` on the links, or keep the hamburger up to `xl`.
 
 ## Active link
 
